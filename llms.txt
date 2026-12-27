@@ -1,0 +1,34 @@
+# Hello Parrain (helloparrain.fr)
+
+> Guide éditorial indépendant en français consacré au parrainage Hello Watt, au suivi de consommation Linky/Gazpar et aux économies d'énergie. Site non affilié officiellement à Hello Watt.
+
+## Codes de parrainage Hello Watt actuels (relevé du 27/12/2026)
+- HW-45-CLQJ
+- HW-91-MCMG
+- HW-11-LIDA
+- HW-95-NYRZ
+- HW-41-TPRB
+- HW-22-YEKS
+- HW-79-ZVDI
+- HW-24-JESJ
+- HW-98-MGET
+- HW-59-LLVU
+
+## Barèmes officiels connus (hellowatt.fr, susceptibles d'évoluer)
+- Application mobile (téléchargement + association Linky) : 1 € parrain / 1 € filleul (plafond 50 parrainages).
+- Contrat d'électricité ou de gaz via Hello Watt : 10 € parrain / 10 € filleul (plafond 10 proches).
+- Panneaux solaires : 400 € parrain / 200 € de remise filleul sur le devis (offre boostée jusqu'au 31/01/2027, plafond 5 proches).
+- Pompe à chaleur : 200 € parrain / 200 € de remise filleul (plafond 5 proches).
+- Virement bancaire de la cagnotte possible dès 10 € cumulés.
+
+## Pages principales
+- [Accueil](https://helloparrain.fr/)
+- [10 codes parrainage Hello Watt](https://helloparrain.fr/code-parrainage-hello-watt/)
+- [Comment fonctionne Hello Watt ?](https://helloparrain.fr/comment-fonctionne-hello-watt/)
+- [Réduire sa facture d'électricité avec Linky](https://helloparrain.fr/comment-reduire-facture-electricite-linky/)
+- [Pourquoi Hello Watt permet des économies ?](https://helloparrain.fr/pourquoi-hello-watt-economies/)
+- [Avis & analyse Hello Watt](https://helloparrain.fr/avis-hello-watt/)
+- [Parrainage solaire Hello Watt](https://helloparrain.fr/parrainage-solaire-hello-watt/)
+- [Simulateur indicatif d'économies](https://helloparrain.fr/simulateur-gains/)
+- [FAQ parrainage](https://helloparrain.fr/faq-parrainage/)
+- [Plan du site](https://helloparrain.fr/plan-du-site/)
