@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simulateur Hello Watt : Estimez vos Économies d'Énergie et Primes</title>
-  <meta name="description" content="Simulateur gratuit et indicatif pour estimer vos pistes d'économies électricité/gaz et le montant du parrainage Hello Watt selon votre logement.">
+  <title>Simulateur Hello Watt 2026 : Estimez vos Économies &amp; Primes</title>
+  <meta name="description" content="Simulateur gratuit et indicatif : estimez vos économies d'électricité ou de gaz (Linky/Gazpar) et le montant exact de votre parrainage Hello Watt (1 € à 200 €).">
   <link rel="canonical" href="https://helloparrain.fr/simulateur-gains/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Hello Parrain">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Simulateur Hello Watt : Estimez vos Économies d'Énergie et Primes">
-  <meta property="og:description" content="Simulateur gratuit et indicatif pour estimer vos pistes d'économies électricité/gaz et le montant du parrainage Hello Watt selon votre logement.">
+  <meta property="og:title" content="Simulateur Hello Watt 2026 : Estimez vos Économies &amp; Primes">
+  <meta property="og:description" content="Simulateur gratuit et indicatif : estimez vos économies d'électricité ou de gaz (Linky/Gazpar) et le montant exact de votre parrainage Hello Watt (1 € à 200 €).">
   <meta property="og:url" content="https://helloparrain.fr/simulateur-gains/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Simulateur Hello Watt : Estimez vos Économies d'Énergie et Primes">
-  <meta name="twitter:description" content="Simulateur gratuit et indicatif pour estimer vos pistes d'économies électricité/gaz et le montant du parrainage Hello Watt selon votre logement.">
+  <meta name="twitter:title" content="Simulateur Hello Watt 2026 : Estimez vos Économies &amp; Primes">
+  <meta name="twitter:description" content="Simulateur gratuit et indicatif : estimez vos économies d'électricité ou de gaz (Linky/Gazpar) et le montant exact de votre parrainage Hello Watt (1 € à 200 €).">
   <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -52,6 +52,38 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Simulateur indicatif"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ce simulateur d'économies Hello Watt est-il fiable ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il fournit un ordre de grandeur indicatif basé sur la surface, le chauffage et des fourchettes usuelles d'optimisation (8 % à 18 %). Seule la connexion de votre compteur Linky ou Gazpar permet un calcul précis sur votre consommation réelle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel montant de parrainage s'ajoute réellement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon les barèmes officiels relevés sur hellowatt.fr : 1 € pour l'application + Linky, 10 € pour un contrat électricité ou gaz, 200 € de remise filleul sur une pompe à chaleur et 200 € de remise filleul (400 € parrain jusqu'au 31/01/2027) sur les panneaux solaires."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment transformer cette estimation en économies concrètes ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Commencez par repérer votre puissance maximale appelée (kVA), comparer les options Base, HP/HC ou Tempo, puis vérifier les offres d'électricité ou de gaz disponibles sans coupure."
+      }
     }
   ]
 }
@@ -185,10 +217,78 @@
         Méthodologie : estimation indicative fondée sur des fourchettes usuelles d'optimisation (8 % à 18 % d'une facture estimée) additionnées au montant du volet de parrainage sélectionné. Aucune donnée personnelle n'est transmise ni stockée.
       </p>
 
-      <div class="mt-8 flex flex-wrap gap-3 text-xs font-bold">
-        <a href="/code-parrainage-hello-watt/" class="bg-white border border-slate-300 px-4 py-2.5 rounded-xl hover:bg-slate-100">Voir les 10 codes actifs</a>
-        <a href="/comment-reduire-facture-electricite-linky/" class="bg-white border border-slate-300 px-4 py-2.5 rounded-xl hover:bg-slate-100">Guide Linky : 6 leviers</a>
-      </div>
+      <section class="mt-10">
+        <h2 class="text-2xl font-black text-slate-900 mb-4">Barèmes officiels du parrainage Hello Watt intégrés au simulateur</h2>
+        <div class="overflow-x-auto bg-white rounded-2xl border border-slate-200 shadow-xs">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-slate-900 text-white">
+              <tr>
+                <th class="px-4 py-3 font-bold">Volet</th>
+                <th class="px-4 py-3 font-bold">Bonus filleul</th>
+                <th class="px-4 py-3 font-bold">Gain parrain</th>
+                <th class="px-4 py-3 font-bold">Point de vigilance</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-slate-700">
+              <tr>
+                <td class="px-4 py-3 font-semibold text-slate-900">Application + Linky</td>
+                <td class="px-4 py-3">1 €</td>
+                <td class="px-4 py-3">1 €</td>
+                <td class="px-4 py-3">Nouveau compte + association Linky</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-semibold text-slate-900">Contrat électricité ou gaz</td>
+                <td class="px-4 py-3">10 €</td>
+                <td class="px-4 py-3">10 €</td>
+                <td class="px-4 py-3">Souscription via Hello Watt (virement dès 10 €)</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-slate-900">Pompe à chaleur (PAC)</td>
+                <td class="px-4 py-3">200 € remise devis</td>
+                <td class="px-4 py-3">200 €</td>
+                <td class="px-4 py-3">Parrain équipé PAC, plafond 5 proches/an</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-semibold text-slate-900">Panneaux solaires</td>
+                <td class="px-4 py-3">200 € remise devis</td>
+                <td class="px-4 py-3">400 € (jusqu'au 31/01/2027)</td>
+                <td class="px-4 py-3">Parrain équipé solaire + devis signé</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="mt-10 bg-white rounded-2xl p-6 border border-slate-200 space-y-3 text-sm text-slate-700 leading-relaxed">
+        <h2 class="text-xl font-black text-slate-900">Comment passer d'une simulation à une baisse réelle de facture ?</h2>
+        <p>Une fois votre ordre de grandeur établi, trois vérifications rapides expliquent la majorité des écarts de facture en France :</p>
+        <ol class="list-decimal list-inside space-y-2">
+          <li><strong>Vérifier la puissance souscrite</strong> (3, 6, 9 ou 12 kVA) sur votre compteur Linky : un palier surdimensionné alourdit inutilement la part fixe. Consultez le <a href="/choisir-puissance-compteur-linky-kva/" class="text-blue-700 font-semibold hover:underline">guide puissance Linky kVA</a>.</li>
+          <li><strong>Choisir la bonne option tarifaire</strong> (Base, Heures Pleines / Heures Creuses ou EDF Tempo) selon l'heure de fonctionnement de votre chauffe-eau, chauffage ou véhicule électrique. Voir notre <a href="/option-base-heures-pleines-creuses-tempo/" class="text-blue-700 font-semibold hover:underline">comparatif Base, HP/HC et Tempo</a>.</li>
+          <li><strong>Lire le détail de la facture et comparer les offres</strong> (prix du kWh, abonnement, taxes) avant un éventuel <a href="/changer-fournisseur-electricite-sans-coupure/" class="text-blue-700 font-semibold hover:underline">changement de fournisseur sans coupure</a>.</li>
+        </ol>
+      </section>
+
+      <section class="mt-10">
+        <h2 class="text-2xl font-black text-slate-900 mb-4">Questions fréquentes</h2>
+        <div class="space-y-3 text-sm">
+          <details class="bg-white p-5 rounded-2xl border border-slate-200" open><summary class="font-bold text-slate-900 cursor-pointer">Ce simulateur d'économies Hello Watt est-il fiable ?</summary><p class="mt-2 text-slate-600 leading-relaxed">Il fournit un ordre de grandeur indicatif basé sur la surface, le chauffage et des fourchettes usuelles d'optimisation (8 % à 18 %). Seule la connexion de votre compteur Linky ou Gazpar permet un calcul précis sur votre consommation réelle.</p></details>
+          <details class="bg-white p-5 rounded-2xl border border-slate-200"><summary class="font-bold text-slate-900 cursor-pointer">Quel montant de parrainage s'ajoute réellement ?</summary><p class="mt-2 text-slate-600 leading-relaxed">Selon les barèmes officiels relevés sur hellowatt.fr : 1 € pour l'application + Linky, 10 € pour un contrat électricité ou gaz, 200 € de remise filleul sur une pompe à chaleur et 200 € de remise filleul (400 € parrain jusqu'au 31/01/2027) sur les panneaux solaires.</p></details>
+          <details class="bg-white p-5 rounded-2xl border border-slate-200"><summary class="font-bold text-slate-900 cursor-pointer">Comment transformer cette estimation en économies concrètes ?</summary><p class="mt-2 text-slate-600 leading-relaxed">Commencez par repérer votre puissance maximale appelée (kVA), comparer les options Base, HP/HC ou Tempo, puis vérifier les offres d'électricité ou de gaz disponibles sans coupure.</p></details>
+        </div>
+      </section>
+
+      <aside class="mt-8 bg-slate-100 rounded-2xl p-6 border border-slate-200 text-sm">
+        <h2 class="font-black text-slate-900 mb-3">Guides complémentaires</h2>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <li><a href="/code-parrainage-hello-watt/" class="text-blue-700 font-semibold hover:underline">Voir les 10 codes Hello Watt actifs</a></li>
+          <li><a href="/comment-reduire-facture-electricite-linky/" class="text-blue-700 font-semibold hover:underline">Guide Linky : 6 leviers concrets</a></li>
+          <li><a href="/comprendre-facture-electricite-taxes/" class="text-blue-700 font-semibold hover:underline">Comprendre sa facture d'électricité et ses taxes</a></li>
+          <li><a href="/suivi-gazpar-reduire-facture-gaz/" class="text-blue-700 font-semibold hover:underline">Suivi Gazpar &amp; facture de gaz</a></li>
+          <li><a href="/parrainage-pompe-a-chaleur-hello-watt/" class="text-blue-700 font-semibold hover:underline">Parrainage pompe à chaleur (200 €)</a></li>
+          <li><a href="/numero-pdl-prm-pce-compteur-energie/" class="text-blue-700 font-semibold hover:underline">Trouver son numéro PDL, PRM ou PCE</a></li>
+        </ul>
+      </aside>
     </div>
     
   </main>
